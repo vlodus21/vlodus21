@@ -1,23 +1,26 @@
-# Hi, I’m Vlodus
+# Hi there, I'm Vlad 👋
 
-I like puzzles where a better solution can be measured in a single instruction.
+**AI enthusiast · Machine learning · Data science · Kaggle**
 
-### What I’m working on
+I like finding out how far I can take an idea with AI. On Kaggle, that means turning a puzzle into a working solver, testing different approaches and measuring what actually improves the result.
 
-I’m exploring how to generate short arithmetic programs for a calculator with limited memory. My Python tools build candidate programs, replay every instruction and count the steps needed to reach all the target numbers.
+### 🚀 Current focus
 
-### A small example
+I'm building a workflow for Kaggle experiments. I use Codex to help write and review code, then run the experiments locally. My goal is to automate the repetitive parts so I can spend more time exploring new ideas.
 
-Starting with **2** and **3**, how many operations does it take to produce **5, 10, 15, 25 and 50**?
+### 🔭 What I'm exploring
 
-```python
-a = 2 + 3    # 5
-b = a * 2    # 10
-c = a * 3    # 15
-d = b + c    # 25
-e = d * 2    # 50
-```
+- **Machine learning and data science** — learning through Kaggle competitions
+- **Mathematical optimization** — finding shorter ways to solve arithmetic puzzles
+- **AI agents and automation** — building tools that can run experiments and check results independently
+- **High-performance computing** — exploring how to make search algorithms faster
 
-Five steps is optimal here. Each operation creates just one number, and all five targets are missing at the start.
+### 🛠️ Tools I'm learning and using
 
-The cases I find most interesting are the ones where spending an extra step on an intermediate value saves several steps later.
+`Python` · `C++` · `Git` · `GitHub` · `Kaggle` · `Codex`
+
+### 🎯 My goals
+
+- Earn my first Kaggle medal.
+- Build an automated research workflow I can reuse across competitions.
+- Turn the most useful ideas from my experiments into projects others can try.
