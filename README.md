@@ -21,6 +21,7 @@ I'm building a workflow for Kaggle experiments. I use Codex to help write and re
 
 ### 🎯 My goals
 
+- Take part in the All-Russian School Olympiad in Artificial Intelligence (ВсОШ по ИИ).
 - Earn my first Kaggle medal.
 - Build an automated research workflow I can reuse across competitions.
 - Turn the most useful ideas from my experiments into projects others can try.
